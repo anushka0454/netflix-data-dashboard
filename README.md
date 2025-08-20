@@ -28,4 +28,4 @@ The dataset was sourced from [Kaggle Netflix Dataset](https://www.kaggle.com/dat
 
 ##  Learnings
 - Hands-on practice with Power BI visualization.  
-- Improved skills in data cleaning & storytelling with dashboards.  
+- Improved skills in data cleaning & storytelling with dashboards. 
